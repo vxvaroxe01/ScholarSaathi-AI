@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Post Matric OBC Scholarship MP",
+    "provider_type": "Government",
+    "eligible_category": "OBC",
+    "max_income": 300000,
+    "min_marks": 50.0,
+    "amount": "₹15,000 - ₹35,000/yr",
+    "last_date": "2027-01-31",
+    "official_link": "https://mp.nic.in",
+    "steps_guide": "1. Register on MP Scholarship Portal -> 2. Verify Samagra ID -> 3. Upload Income & Caste Certificate -> 4. Submit & Print Receipt"
+  },
+  {
+    "id": 2,
+    "title": "Post Matric SC/ST Scholarship MP",
+    "provider_type": "Government",
+    "eligible_category": "SC",
+    "max_income": 600000,
+    "min_marks": 45.0,
+    "amount": "₹20,000 - ₹50,000/yr",
+    "last_date": "2027-01-31",
+    "official_link": "https://mp.nic.in",
+    "steps_guide": "1. Login with Samagra ID -> 2. Attach Aadhaar & Domicile -> 3. Enter College Code -> 4. Final Lock"
+  },
+  {
+    "id": 3,
+    "title": "Medhavi Vidyarthi Yojana (MMVY) MP",
+    "provider_type": "Government",
+    "eligible_category": "ALL",
+    "max_income": 600000,
+    "min_marks": 70.0,
+    "amount": "100% Tuition Fee",
+    "last_date": "2027-02-15",
+    "official_link": "https://mp.nic.in",
+    "steps_guide": "1. Verify 12th Marksheet (70%+ MP Board / 85%+ CBSE) -> 2. Upload Income Certificate -> 3. College Approval"
+  },
+  {
+    "id": 4,
+    "title": "Central Sector Scheme (NSP)",
+    "provider_type": "Government",
+    "eligible_category": "ALL",
+    "max_income": 450000,
+    "min_marks": 80.0,
+    "amount": "₹12,000 - ₹20,000/yr",
+    "last_date": "2027-01-20",
+    "official_link": "https://scholarships.gov.in",
+    "steps_guide": "1. Generate OTR on NSP -> 2. Fill Academic Details -> 3. Upload Bank Passbook & Income Proof -> 4. Submit"
+  },
+  {
+    "id": 5,
+    "title": "AICTE Pragati Scholarship for Girls",
+    "provider_type": "Government",
+    "eligible_category": "ALL",
+    "max_income": 800000,
+    "min_marks": 60.0,
+    "amount": "₹50,000/yr",
+    "last_date": "2027-01-25",
+    "official_link": "https://scholarships.gov.in",
+    "steps_guide": "1. Apply on NSP under AICTE -> 2. Upload Admission Letter & Family Income Certificate -> 3. Institute Verification"
+  },
+  {
+    "id": 6,
+    "title": "Reliance Foundation Undergraduate Scholarship",
+    "provider_type": "Private",
+    "eligible_category": "ALL",
+    "max_income": 1500000,
+    "min_marks": 60.0,
+    "amount": "Up to ₹2,00,000",
+    "last_date": "2027-02-10",
+    "official_link": "https://reliancefoundation.org",
+    "steps_guide": "1. Complete Online Aptitude Test -> 2. Upload Marksheets & Income Proof -> 3. Submit Essay"
+  },
+  {
+    "id": 7,
+    "title": "HDFC Badhte Kadam Scholarship",
+    "provider_type": "Private",
+    "eligible_category": "ALL",
+    "max_income": 600000,
+    "min_marks": 60.0,
+    "amount": "₹18,000 - ₹1,00,000",
+    "last_date": "2027-01-30",
+    "official_link": "https://buddy4study.com",
+    "steps_guide": "1. Create Profile -> 2. Upload Aadhaar, Previous Marksheet & Fee Receipt -> 3. Telephonic Interview"
+  },
+  {
+    "id": 8,
+    "title": "Tata Pankh Scholarship Program",
+    "provider_type": "Private",
+    "eligible_category": "ALL",
+    "max_income": 250000,
+    "min_marks": 60.0,
+    "amount": "Up to ₹12,000",
+    "last_date": "2027-02-05",
+    "official_link": "https://buddy4study.com",
+    "steps_guide": "1. Register Online -> 2. Upload Income Certificate (<2.5 Lakh) & Marksheet -> 3. Document Verification"
+  }
+]
